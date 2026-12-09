@@ -1,0 +1,7 @@
+[
+  {"id": 1, "title": "Сумма цифр", "category": "циклы", "amount": 4, "completed": false},
+  {"id": 2, "title": "Палиндром", "category": "строки", "amount": 2, "completed": true},
+  {"id": 3, "title": "Словарь частот", "category": "коллекции", "amount": 6, "completed": false},
+  {"id": 4, "title": "Чтение JSON", "category": "файлы", "amount": 3, "completed": true},
+  {"id": 5, "title": "Итоговый проект", "category": "файлы", "amount": 5, "completed": false}
+]
